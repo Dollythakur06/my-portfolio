@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Dolly's Portfolio</title>
+</head>
+<body>
+    <h1>Welcome to my Portfolio</h1>
+    <p id="user-name">Loading...</p>
+
+    <script type="module">
+      import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.0/firebase-app.js";
+      import { getFirestore, doc, getDoc } from "https://www.gstatic.com/firebasejs/10.7.0/firebase-firestore.js";
+
+      const firebaseConfig = {
+        apiKey: "AIzaSyAnHZA0kHGXeuIHC5jlo9d0ZYfb6otnL-Y",
+        authDomain: "my-portfolio-9511c.firebaseapp.com",
+        projectId: "my-portfolio-9511c",
+        storageBucket: "my-portfolio-9511c.firebasestorage.app",
+        messagingSenderId: "1040418833920",
+        appId: "1:1040418833920:web:735499149a2f3990047ae5",
+        measurementId: "G-G0J8C1G4LV"
+      };
+
+      const app = initializeApp(firebaseConfig);
+      const db = getFirestore(app);
+      console.log("Firebase connected!");
+    </script>
+</body>
+</html>
